@@ -15,7 +15,7 @@ export interface Env {
   ORCID_BASE?: string;            // https://orcid.org (or https://sandbox.orcid.org for testing)
   DEV_LOGIN?: string;             // "true" only in .dev.vars for local tests; ignored unless the request is to localhost
   MOCK_CLAUDE?: string;           // "true" only in .dev.vars for local tests; ignored unless the request is to localhost
-  // switches (version 0.2.0): everything that can cost money or expose data is off unless turned on here
+  // switches (version 0.1.0): everything that can cost money or expose data is off unless turned on here
   GATE_SITE?: string;             // "true" (default): the page, scripts and data files refuse anyone not signed in
   FEATURE_ANSWERS?: string;       // "off" (default), or "admin": Claude answers for administrators only, on the desk's own key
   FEATURE_PAYMENTS?: string;      // "off" (default) or "on": Stripe checkout, portal and webhook

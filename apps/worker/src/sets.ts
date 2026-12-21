@@ -84,7 +84,7 @@ export async function inviteToTeam(req: Request, env: Env, user: User, teamId: s
   const existing = ident.includes('@') ? await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(ident).first<{ id: string }>() : null;
   if (existing) await env.DB.prepare('INSERT OR IGNORE INTO team_members (team_id, user_id, role) VALUES (?, ?, ?)').bind(teamId, existing.id, 'member').run();
   else await env.DB.prepare('INSERT OR IGNORE INTO team_invites (team_id, identifier, created_at) VALUES (?, ?, ?)').bind(teamId, ident, now()).run();
-  // Version 0.2.0 (review item C3): while the desk is invitation-only, a team invitation does not let a new person
+  // Version 0.1.0 (review item C3): while the desk is invitation-only, a team invitation does not let a new person
   // through the desk's own gate; an administrator approves it (it appears under pending team invitations).
   const gated = env.INVITE_ONLY === 'true' && !isAdmin(env, user);
   if (!existing && !gated) await env.DB.prepare('INSERT OR IGNORE INTO invites (identifier, note, created_at) VALUES (?, ?, ?)').bind(ident, `team ${teamId}`, now()).run();

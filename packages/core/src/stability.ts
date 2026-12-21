@@ -109,7 +109,7 @@ export function flagsOf(m: Material, cal?: Calibration | null): Flag[] {
 
 /**
  * Certainty used in ranking, 0 to 1. Rewards closeness to the hull, never depth below it.
- * Version 0.2.0 (review items A4 and B2): a model-only candidate near the hull gets 0.3, the share of checked
+ * Version 0.1.0 (review items A4 and B2): a model-only candidate near the hull gets 0.3, the share of checked
  * candidates that DFT put near the hull; a known compound with no energy on record gets 0.5, above any model-only
  * candidate; a typed formula with no energy gets 0.2.
  */

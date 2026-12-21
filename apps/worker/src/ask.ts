@@ -3,7 +3,7 @@
  * fixes the model, the system prompt and the tool list, so the endpoint cannot be used as a general-purpose proxy
  * with other instructions or tools.
  *
- * Version 0.2.0: answers are off unless FEATURE_ANSWERS is "admin", and then only administrators may ask, on the
+ * Version 0.1.0: answers are off unless FEATURE_ANSWERS is "admin", and then only administrators may ask, on the
  * desk's own key. Because the page posts the tool results itself, a person could post made-up results; that is
  * acceptable only for the desk's own administrators. Before answers open to anyone else, the seven tools must run
  * on the server (docs/RELEASE.md).

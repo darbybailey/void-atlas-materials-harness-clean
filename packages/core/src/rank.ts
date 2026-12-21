@@ -1,7 +1,7 @@
 /**
  * Filters and ranking for searches by need.
  *
- * Version 0.2.0 (review item C1): a search takes material ids and reads each one through the store's view(), which
+ * Version 0.1.0 (review item C1): a search takes material ids and reads each one through the store's view(), which
  * for a candidate is a cursor over the columnar table, so no Material object is built per candidate. Results are
  * RankedRow objects that hold an id and a score; their Material is built only when `m` is read, which the pages do
  * for the rows they show.

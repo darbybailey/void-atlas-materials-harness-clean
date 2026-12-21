@@ -1,7 +1,7 @@
 /**
  * The desk's server: sign-in, accounts and credits, saved sets, teams, Claude answers, payments and the data API.
  *
- * Version 0.2.0 (review items C3 and C5): every request reaches this code first
+ * Version 0.1.0 (review items C3 and C5): every request reaches this code first
  * (run_worker_first = true in wrangler.toml), and with GATE_SITE on (the default) the page, its scripts and every
  * data file are refused to anyone who is not signed in. Payments, the data API and Claude answers are off unless
  * switched on in wrangler.toml.

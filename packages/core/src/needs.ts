@@ -1,6 +1,6 @@
 /**
  * Searches by need. Version 2 (desk 0.1) corrected five searches that put unsuitable materials first in the
- * 10 December 2026 user test. Version 3 (desk 0.2.0) corrects the searches the 20 December review found still
+ * 10 December 2026 user test. Version 3 (desk 0.1.0) corrects the searches the 20 December review found still
  * wrong (review item A2): gases and liquids are left out, diamond and other non-metal elements enter the hardness
  * search, a measured gap above zero counts as a gap, space shielding needs hydrogen again, the thermoelectric search
  * ranks by an estimate of lattice thermal conductivity, and the ductile search hides scarce metals. Each change and

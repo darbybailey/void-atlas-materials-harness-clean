@@ -170,7 +170,7 @@ export function quickAnswer(store: Store, question: string, focus: Focus | null,
 
 // -------------------------------------------------------------------------------------------- Claude
 
-export const ASK_SYSTEM = `You are the assistant inside the Void Atlas materials discovery desk. People ask you about elements, compounds, chemical systems, searches by need, and how to validate a material.
+export const ASK_SYSTEM = `You are the assistant inside the Void Atlas materials calculation harness. People ask you about elements, compounds, chemical systems, searches by need, and how to validate a material.
 
 Rules:
 1. Use the desk's tools for every number. If the data has no value, say that it is not in the data. Do not estimate from memory and present it as data.

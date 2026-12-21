@@ -12,7 +12,7 @@
  * A metal counts as fixed-valence when at least 95% of its ICSD 2024 reports with a positive state use one
  * state (our threshold, computed from SMACT's report counts).
  *
- * Version 0.2.0 (review item A3): a lighter, less electronegative halogen may be the positive centre when a more
+ * Version 0.1.0 (review item A3): a lighter, less electronegative halogen may be the positive centre when a more
  * electronegative halogen is present (I in ICl2− and ICl4−, Br in BrF4−, Cl in ClF4−); iodine- and bromine-rich
  * compositions are never decisive failures (polyiodides such as Cs2I8 exist); complex fluoride salts (LiPF6,
  * LiBF4, KSbF6) are ionic with a positive centre; ammonium salts get their own class; the electronegativity test

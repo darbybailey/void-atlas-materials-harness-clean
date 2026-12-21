@@ -13,7 +13,7 @@ const files = [
   ['elements.json'], ['meta.json'], ['known.json'], ['phases.json'], ['near.json'], ['reference_gaps.json'],
   ['standards/standards.json', 'standards.json'], ['cands_1.json'], ['cands_2.json']
 ].map(([src, name]) => (name ? [src, name] : [`${dataDir}/${src}`, src]));
-// files from an earlier data version (stable.json until 0.2.0) are removed so they are never served
+// files from an earlier data version (stable.json) are removed so they are never served
 for (const f of readdirSync(out)) if (!files.some(([, n]) => n === f) && f !== 'manifest.json') rmSync(resolve(out, f));
 const manifest = { built: new Date().toISOString().slice(0, 10), files: {} };
 for (const [src, name] of files) {
