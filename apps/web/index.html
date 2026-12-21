@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // The page loads its scripts and data by relative paths, which need its address to end in a slash when it lives
+  // in a folder (for example /desks/void-atlas-materials/). Add the slash if it is missing. Not inside a frame, where
+  // the host (such as a Claude artifact) decides the address.
+  (function () {
+    var p = location.pathname, last = p.slice(p.lastIndexOf('/') + 1);
+    if (window.self === window.top && p.length > 1 && last !== '' && last.indexOf('.') < 0) location.replace(p + '/' + location.search + location.hash);
+  })();
+</script>
+<title>Void Atlas desk</title>
+<meta name="claude:search" content="A materials calculation harness: a map of elements and compounds drawn as a hypergraph, with searches by need, a validation dossier for any composition, and questions answered from the data. People pick a point on the map, ask about it, check whether a compound is stable or new, see the industry-standard tests, and save combinations. It looks like a scientific instrument panel around a large circular element map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+</head>
+<body>
+<div id="boot" class="boot">
+  <h1>Void Atlas desk</h1>
+  <p id="boot-msg">Loading the element and compound data…</p>
+  <div class="bar"><span id="boot-bar"></span></div>
+</div>
+<div id="app"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

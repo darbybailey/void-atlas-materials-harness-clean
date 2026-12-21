@@ -1,0 +1,55 @@
+# Void Atlas desk on Cloudflare Workers. See docs/DEPLOY_CLOUDFLARE.md for every step.
+name = "void-atlas-desk"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+# No workers.dev address and no preview addresses: the desk answers only on the hostname you route to it, so
+# Cloudflare Access in front of that hostname cannot be bypassed.
+workers_dev = false
+preview_urls = false
+
+# The built web app (apps/web/dist) is served as static assets. Every request reaches the worker first, which
+# refuses the page, its scripts and the data files to anyone not signed in while GATE_SITE is on (review item C5).
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "void-atlas-desk"
+database_id = "REPLACE_WITH_THE_ID_FROM_wrangler_d1_create"
+migrations_dir = "migrations"
+
+# hourly clean-up of rate-limit counters and expired sessions
+[triggers]
+crons = ["17 * * * *"]
+
+[vars]
+SITE_URL = "https://desk.example.org"
+INVITE_ONLY = "true"
+ADMIN_EMAILS = ""
+# Switches. Everything that can cost money or expose data stays off until you turn it on here.
+GATE_SITE = "true"          # the page and the data files need a sign-in
+FEATURE_ANSWERS = "off"     # "admin": Claude answers for administrators only, on the desk's own key
+FEATURE_PAYMENTS = "off"    # "on": Stripe checkout, portal and webhook
+FEATURE_DATA_API = "off"    # leave off; do not deploy this empty-harness pack
+# Cloudflare Access: set both to make the desk trust and check Access sign-ins (docs/DEPLOY_CLOUDFLARE.md)
+ACCESS_TEAM_DOMAIN = ""     # https://<team>.cloudflareaccess.com
+ACCESS_AUD = ""             # the Access application's audience tag
+FREE_CREDITS_MONTHLY = "200"
+CREDIT_USD = "0.01"
+# Check this id against Anthropic's current model list before turning answers on.
+CLAUDE_MODEL = "claude-sonnet-5-5"
+# Set these from Anthropic's current price list for CLAUDE_MODEL before turning answers on.
+PRICE_IN_PER_MTOK = ""
+PRICE_OUT_PER_MTOK = ""
+ORCID_BASE = "https://orcid.org"
+# The four tiers (Free, Pro at $5, Premium, Custom). Claude answers are paid per question from credits. A tier can
+# be bought only once it has a Stripe price id and FEATURE_PAYMENTS is on; until then nothing here is for sale.
+PLANS = '''[
+  {"id": "pro", "name": "Pro", "credits": 500, "price": "$5 a month", "stripePrice": "", "features": ["Saved sets without the free limit", "Claude answers paid per question from credits"]},
+  {"id": "premium", "name": "Premium", "credits": 2000, "price": "Set in Stripe", "stripePrice": "", "features": ["Everything in Pro", "Team spaces for shared saved sets"], "teams": true},
+  {"id": "custom", "name": "Custom", "credits": 0, "price": "By arrangement", "stripePrice": "", "features": ["Private deployment or data agreement, arranged directly"]}
+]'''

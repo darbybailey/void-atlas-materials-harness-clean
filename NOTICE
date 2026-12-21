@@ -1,0 +1,42 @@
+Void Atlas materials harness
+Copyright 2026 Pip Projects, Inc.
+
+This product is prepared under the Apache License, Version 2.0 (see LICENSE).
+
+This copy ships empty known-compound, candidate, near-hull, phase, and reference-gap files.
+The page needs an element table to boot. That table is documented in DATA_REMAINING.md.
+Software and data licences are listed in docs/LICENSES.md.
+
+Data remaining in the boot element table
+- Element identity (symbol, name, atomic number, block, period, group, mass), room-temperature state, and density.
+  Handbook and paper sources are named on each remaining mechanical row where a value is present.
+- Electronegativity used to order formulas and to classify compositions. Values are the compiled boot-table figures.
+- Oxidation-state statistics from SMACT (MIT licence).
+- Chemical scales from mendeleev (MIT licence): Mendeleev number, Pettifor scale, and Glawe scale, where present.
+- Verified mechanical values that remain after unverified rows were omitted: bulk modulus K, shear modulus G,
+  longitudinal sound speed V_L, and acoustic impedance Z_L, where present. Named sources on those rows include
+  CRC measured sound speeds, Kittel bulk-modulus corrections, McSkimin, Hall, McSkimin and Andreatch,
+  Royer and Dieulesaint, and the WebElements compilation of density and moduli.
+- X-ray mass attenuation from the Elam, Ravel and Sieber tables via xraydb (MIT licence).
+- USGS Mineral Commodity Summaries 2026 prices, US production levels, and import reliance, where USGS gives a
+  usable value (public domain). Legacy element `price` values were removed. Remaining prices are those USGS MCS
+  values on `src.pr` where present.
+- 2025 Federal Register critical minerals list (public domain).
+- Chinese export-control notes from MOFCOM and GACC announcements, cited by name, number and date.
+- DFARS specialty-metal notes, where present, from the public DFARS clause text.
+
+Omitted from this copy
+- Compound catalogs, candidate lists, and near-hull dumps.
+- Wikipedia / December 2024 compilation fallback prices (CC BY-SA 4.0).
+- Legacy element `price` values that differed from USGS MCS `src.pr.usd`.
+- Unverified element mechanical values.
+- Supply-risk scores and related concentration, producer, recycling, and substitute notes (70 elements had scores;
+  no redistributable source was confirmed).
+- Life-cycle greenhouse-gas values (68) and energy values (56), including German Environment Agency ProBas/UBA
+  and GEMIS figures and the other named life-cycle papers. Redistribution licence for that compiled table was
+  not confirmed.
+- Binding-energy fields and element uses text, whose compiled sources were not confirmed for this harness.
+
+Software
+- Preact and @preact/signals (MIT), htm (Apache 2.0), d3-force (ISC), Stripe Node library (MIT), Zod (MIT),
+  Vite and Vitest (MIT), TypeScript (Apache 2.0), Wrangler (MIT or Apache 2.0).

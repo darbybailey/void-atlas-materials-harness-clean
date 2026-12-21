@@ -1,0 +1,31 @@
+{
+  "name": "void-atlas-materials-harness",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Void Atlas 2.0 materials calculation harness. Ships no compound catalog. A user can load their own open tables.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "apps/web",
+    "apps/worker"
+  ],
+  "scripts": {
+    "test": "npm run -w packages/core test",
+    "test:server": "npm run -w apps/worker test",
+    "typecheck": "tsc -p packages/core && tsc -p apps/web && tsc -p apps/worker",
+    "copy-data": "DESK_DATA=data/example node scripts/copy-data.mjs",
+    "build": "npm run copy-data && DESK_EDITION=public npm run -w apps/web build",
+    "dev": "npm run copy-data && npm run -w apps/web dev",
+    "dev:server": "npm run -w apps/worker dev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

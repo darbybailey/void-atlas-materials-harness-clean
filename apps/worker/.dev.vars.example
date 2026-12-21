@@ -1,0 +1,14 @@
+# Copy this file to .dev.vars for local worker tests (wrangler dev on localhost).
+# Test values only. Never put real credentials in the repository.
+SITE_URL=http://localhost:8787
+INVITE_ONLY=true
+ADMIN_EMAILS=admin@example.test
+DEV_LOGIN=true
+MOCK_CLAUDE=true
+FEATURE_ANSWERS=admin
+ASK_PER_MINUTE=1000
+PRICE_IN_PER_MTOK=3
+PRICE_OUT_PER_MTOK=15
+CREDIT_USD=0.01
+STRIPE_WEBHOOK_SECRET=whsec_local_test_only_0123456789abcdef
+PLANS=[{"id":"premium","name":"Premium","credits":2000,"price":"test","stripePrice":"price_local_test","features":["test"],"api":true,"teams":true}]

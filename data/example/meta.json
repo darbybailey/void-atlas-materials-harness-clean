@@ -1,0 +1,188 @@
+{
+ "version": "0.2.0",
+ "built": "2026-12-21",
+ "edition": "empty-harness",
+ "known_basis": "open",
+ "finder": {
+  "version": "none (empty harness; no candidates)",
+  "generated": ""
+ },
+ "models": {},
+ "runs": {},
+ "extended": {},
+ "sourcing_meta": {
+  "as_of": "2026-09-28",
+  "levels": {
+   "3": "Mined and refined in the US",
+   "2": "Processed in the US, mostly from imported material",
+   "1": "Only recycled, by-product or small-scale US output, or mined here and refined abroad",
+   "0": "No US production reported",
+   "None": "Not assessed"
+  },
+  "level_rules": {
+   "3": "A US mine, well, brine or air-separation plant supplies the raw material and US plants refine it, at commercial scale in 2025. By-products recovered at US plants from US ore count.",
+   "2": "US plants produce the refined element, its metal or its standard compounds at commercial scale, but mostly from imported raw material or intermediates. Making steel, alloys or finished products from imported metal does not count.",
+   "1": "The only US output is recovered from scrap, recovered in small or undisclosed amounts as a by-product, made at pilot or small scale, or mined in the US and exported for refining.",
+   "0": "USGS reports no US mine, refinery or recycling output.",
+   "None": "Not covered by the USGS Mineral Commodity Summaries (mostly radioactive or synthetic elements)."
+  },
+  "counts": {
+   "3": 36,
+   "2": 12,
+   "1": 26,
+   "0": 8,
+   "None": 36
+  },
+  "price_note": "USGS 2025 reference prices converted to US dollars per kilogram of the element. They are annual averages, often for a compound or an ore rather than the pure element, and they are not quotes. Where USGS gives no usable price, this empty harness leaves the price empty.",
+  "china_general": [
+   {
+    "ins": "Announcement No. 46 of 2024, paragraph 1",
+    "text": "China bans exports of every dual-use item to US military users or for military uses (in force).",
+    "src": [
+     "http://xkzj.mofcom.gov.cn/tzgg/art/2024/art_3ef55b1c3cf1430a83b7cbb26aa24b9c.html",
+     "https://www.pillsburylaw.com/en/news-and-insights/china-suspends-export-controls-certain-critical-minerals-related-items.html"
+    ]
+   },
+   {
+    "ins": "Announcement No. 23 of 2026",
+    "text": "China bans exports of dual-use items to 10 listed US companies, including MP Materials and USA Rare Earth, and their transfer from third countries (in force since 22 June 2026).",
+    "src": [
+     "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_dfa9cc5c1e004d7fbb86f83d249e7986.html"
+    ]
+   },
+   {
+    "ins": "Announcements No. 56, 61 and 62 of 2025",
+    "text": "Controls on rare-earth ores, equipment and extractants, on foreign-made items containing Chinese rare earths, and on rare-earth technologies are suspended; Announcement No. 58 of 2026 continues the suspension to 10 January 2027. A 2023 ban on exporting rare-earth extraction, separation and magnet technologies remains in force.",
+    "src": [
+     "http://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_1315078cebe04210bc35c72a4e7f7967.html",
+     "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_b1ec77dd3f0d4762952904df7cdaadec.html",
+     "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html"
+    ],
+    "ends": "2027-01-10"
+   }
+  ],
+  "china_unconfirmed": [
+   "Whether general licences have actually been issued for gallium, germanium, antimony or graphite.",
+   "Whether the silver licence requirement is new since 2023.",
+   "The status of the FAR Overhaul final rules after April 2026.",
+   "What the Section 232 180-day progress report said."
+  ],
+  "dfars": {
+   "clause": "DFARS 252.225-7009 Restriction on Acquisition of Certain Articles Containing Specialty Metals (JAN 2023)",
+   "requirement": "Except as provided in paragraph (c) of this clause, any specialty metals incorporated in items delivered under this contract shall be melted or produced in the United States, its outlying areas, or a qualifying country.",
+   "qualifying": [
+    "Australia",
+    "Austria",
+    "Belgium",
+    "Canada",
+    "Czech Republic",
+    "Denmark",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Israel",
+    "Italy",
+    "Japan",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Turkey",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "url": "https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/subpart-252.2/section-252.225-7009",
+   "eo": {
+    "date": "2026-07-20",
+    "summary": "From 1 January 2027, waivers under 10 U.S.C. 4872(c)(1) are to stop unless the contractor submits a formal mitigation plan; contractors must map their supply chains and qualify domestic sources within 180 days.",
+    "url": "https://www.federalregister.gov/documents/2026/07/23/2026-15003/securing-americas-defense-supply-chains-and-ensuring-domestic-acquisition-of-critical-materials"
+   }
+  },
+  "far": {
+   "threshold": 65,
+   "url": "https://www.ecfr.gov/current/title-48/chapter-1/subchapter-D/part-25/subpart-25.1/section-25.101"
+  },
+  "s232": "Proclamation 11001 (14 January 2026) found that imports of processed critical minerals threaten US national security and chose negotiations with trading partners, including possible price floors, over tariffs. As of 28 September 2026 no Section 232 tariff or import restriction on them had been imposed.",
+  "s232_url": "https://www.federalregister.gov/documents/2026/01/20/2026-01045/adjusting-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united",
+  "crit_url": "https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals",
+  "usgs_url": "https://pubs.usgs.gov/publication/mcs2026",
+  "controls_checked": "2026-12-21"
+ },
+ "energies_keV": [
+  60,
+  100,
+  140,
+  662
+ ],
+ "sources": [
+  "This copy ships empty known-compound, candidate, near-hull, phase, and reference-gap files. Load your own open tables.",
+  "Element table: 118 rows kept so the page can boot. Identity, electronegativity, Pettifor and related chemical scales, oxidation states, hazards, density, verified mechanical values including remaining longitudinal speed and impedance, X-ray attenuation, USGS MCS 2026 prices and import reliance where present, 2025 Federal Register critical-mineral flags, and Chinese export-control notes cited by announcement.",
+  "Omitted from the element table: Wikipedia / December 2024 compilation fallback prices, unverified mechanical values, supply-risk scores and related concentration notes, life-cycle greenhouse-gas and energy values, binding-energy fields, and element uses text.",
+  "Oxidation states: SMACT (MIT). Chemical scales: mendeleev (MIT). X-ray attenuation: Elam, Ravel and Sieber tables via xraydb.",
+  "Prices and US production: USGS Mineral Commodity Summaries 2026 (public domain). Critical minerals: 2025 Federal Register list (public domain). Chinese export-control notes: MOFCOM and GACC announcements, cited by name, number and date."
+ ],
+ "stats": {
+  "candidates": 0,
+  "known": 0,
+  "near_hull_rows": 0,
+  "on_hull_rows": 0,
+  "elements": 118
+ },
+ "element_strip": {
+  "compilation_prices_removed": [
+   "H",
+   "B",
+   "O",
+   "Ne",
+   "P",
+   "Ar",
+   "Fe",
+   "Kr",
+   "Tc",
+   "Xe",
+   "Pm",
+   "Tm",
+   "Os",
+   "Po",
+   "Ac",
+   "Th",
+   "U",
+   "Np",
+   "Pu",
+   "Am",
+   "Cm",
+   "Bk",
+   "Cf"
+  ],
+  "unverified_mechanical_values_removed": [
+   "Li",
+   "Be",
+   "Na",
+   "Ga",
+   "Se",
+   "Mo",
+   "Cd",
+   "Cs",
+   "Yb",
+   "Ir",
+   "Pt",
+   "U",
+   "Pu"
+  ],
+  "note": "See DATA_REMAINING.md",
+  "supply_risk_removed": 70,
+  "life_cycle_gwp_removed": 68,
+  "life_cycle_energy_removed": 56,
+  "binding_energy_removed": true,
+  "element_uses_removed": true
+ }
+}

@@ -1,0 +1,704 @@
+{
+ "version": "0.1.0",
+ "checked": "2026-12-14",
+ "note": "Designations, titles and current editions were checked on the publisher's own page (ASTM store, IEC webstore, SAE, OSTI) on the date shown. Scopes are written in our own words; no standard text is reproduced. ASTM, IEC, SAE and ISO documents are sold by their publishers; the energy-department best-practice guide is free.",
+ "standards": [
+  {
+   "id": "astm-e8",
+   "org": "ASTM",
+   "designation": "E8/E8M-25",
+   "title": "Standard Test Methods for Tension Testing of Metallic Materials",
+   "scope": "Yield strength, tensile strength, elongation and reduction of area of metals at room temperature.",
+   "url": "https://store.astm.org/standards/e8_e8m",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "strength",
+    "ductility"
+   ]
+  },
+  {
+   "id": "astm-e23",
+   "org": "ASTM",
+   "designation": "E23-25",
+   "title": "Standard Test Methods for Notched Bar Impact Testing of Metallic Materials",
+   "scope": "Charpy and Izod impact energy of notched metal bars, a screen for brittle fracture.",
+   "url": "https://store.astm.org/e0023-25.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "toughness"
+   ]
+  },
+  {
+   "id": "astm-e111",
+   "org": "ASTM",
+   "designation": "E111-17(2025)e1",
+   "title": "Standard Test Method for Young's Modulus, Tangent Modulus, and Chord Modulus",
+   "scope": "Static elastic modulus of structural materials from a stress-strain test.",
+   "url": "https://store.astm.org/standards/e111",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "E"
+   ]
+  },
+  {
+   "id": "astm-e1876",
+   "org": "ASTM",
+   "designation": "E1876-22",
+   "title": "Standard Test Method for Dynamic Young's Modulus, Shear Modulus, and Poisson's Ratio by Impulse Excitation of Vibration",
+   "scope": "Elastic constants from the resonant frequencies of a tapped bar or rod; non-destructive and needs only small specimens.",
+   "url": "https://store.astm.org/e1876-22.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "E",
+    "G",
+    "nu"
+   ]
+  },
+  {
+   "id": "astm-c1259",
+   "org": "ASTM",
+   "designation": "C1259-21(2026)",
+   "title": "Standard Test Method for Dynamic Young's Modulus, Shear Modulus, and Poisson's Ratio for Advanced Ceramics by Impulse Excitation of Vibration",
+   "scope": "The impulse-excitation method for advanced ceramics.",
+   "url": "https://store.astm.org/c1259-21r26.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "E",
+    "G",
+    "nu"
+   ]
+  },
+  {
+   "id": "astm-e494",
+   "org": "ASTM",
+   "designation": "E494-20(2025)",
+   "title": "Standard Practice for Measuring Ultrasonic Velocity in Materials by Comparative Pulse-Echo Method",
+   "scope": "Longitudinal and shear sound speeds by pulse-echo comparison with a reference; with the density these give the elastic constants and the acoustic impedance.",
+   "url": "https://store.astm.org/e0494-20r25.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "VL",
+    "VS",
+    "Z"
+   ]
+  },
+  {
+   "id": "astm-e756",
+   "org": "ASTM",
+   "designation": "E756-05(2023)",
+   "title": "Standard Test Method for Measuring Vibration-Damping Properties of Materials",
+   "scope": "Loss factor and modulus of damping materials from a vibrating cantilever beam, over roughly 50 to 5,000 Hz.",
+   "url": "https://store.astm.org/e0756-05r23.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "damping"
+   ]
+  },
+  {
+   "id": "astm-e384",
+   "org": "ASTM",
+   "designation": "E384-22",
+   "title": "Standard Test Method for Microindentation Hardness of Materials",
+   "scope": "Knoop and Vickers microhardness at low forces, for small samples, coatings and single phases.",
+   "url": "https://store.astm.org/e0384-22.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "hardness"
+   ]
+  },
+  {
+   "id": "astm-e92",
+   "org": "ASTM",
+   "designation": "E92-26",
+   "title": "Standard Test Methods for Vickers Hardness and Knoop Hardness of Metallic Materials",
+   "scope": "Vickers and Knoop hardness of metals, with machine verification requirements.",
+   "url": "https://store.astm.org/standards/e92",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "hardness"
+   ]
+  },
+  {
+   "id": "astm-c1327",
+   "org": "ASTM",
+   "designation": "C1327-15(2024)",
+   "title": "Standard Test Method for Vickers Indentation Hardness of Advanced Ceramics",
+   "scope": "Vickers hardness of advanced ceramics, reported in GPa.",
+   "url": "https://store.astm.org/c1327-15r19.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "hardness"
+   ]
+  },
+  {
+   "id": "astm-c1421",
+   "org": "ASTM",
+   "designation": "C1421-18(2025)",
+   "title": "Standard Test Methods for Determination of Fracture Toughness of Advanced Ceramics at Ambient Temperature",
+   "scope": "Fracture toughness KIc of advanced ceramics by precracked beam, surface crack in flexure or chevron notch.",
+   "url": "https://store.astm.org/c1421-18r25.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "toughness"
+   ]
+  },
+  {
+   "id": "astm-c1161",
+   "org": "ASTM",
+   "designation": "C1161-18(2023)",
+   "title": "Standard Test Method for Flexural Strength of Advanced Ceramics at Ambient Temperature",
+   "scope": "Three- and four-point flexural strength of advanced ceramics.",
+   "url": "https://store.astm.org/c1161-18r23.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "strength"
+   ]
+  },
+  {
+   "id": "astm-e399",
+   "org": "ASTM",
+   "designation": "E399-24",
+   "title": "Standard Test Method for Linear-Elastic Plane-Strain Fracture Toughness of Metallic Materials",
+   "scope": "Plane-strain fracture toughness KIc of metals from fatigue-precracked specimens.",
+   "url": "https://store.astm.org/e0399-24.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "toughness"
+   ]
+  },
+  {
+   "id": "astm-e1820",
+   "org": "ASTM",
+   "designation": "E1820-24",
+   "title": "Standard Test Method for Measurement of Fracture Toughness",
+   "scope": "Fracture toughness of metals as K, J or crack-tip opening displacement, including tough materials outside E399.",
+   "url": "https://store.astm.org/standards/e1820",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "toughness"
+   ]
+  },
+  {
+   "id": "astm-g99",
+   "org": "ASTM",
+   "designation": "G99-23",
+   "title": "Standard Test Method for Wear and Friction Testing with a Pin-on-Disk or Ball-on-Disk Apparatus",
+   "scope": "Sliding wear and friction of material pairs; ranks materials, does not reproduce service conditions.",
+   "url": "https://store.astm.org/g0099-23.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "wear"
+   ]
+  },
+  {
+   "id": "astm-b962",
+   "org": "ASTM",
+   "designation": "B962-23",
+   "title": "Standard Test Methods for Density of Compacted or Sintered Powder Metallurgy (PM) Products Using Archimedes' Principle",
+   "scope": "Density of pressed or sintered parts by weighing in air and water; the usual check that a sample is dense enough for property tests.",
+   "url": "https://store.astm.org/b0962-23.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "rho"
+   ]
+  },
+  {
+   "id": "astm-e1461",
+   "org": "ASTM",
+   "designation": "E1461-13(2022)",
+   "title": "Standard Test Method for Thermal Diffusivity by the Flash Method",
+   "scope": "Laser or lamp flash thermal diffusivity from about 75 to 2,800 K; with heat capacity and density it gives thermal conductivity.",
+   "url": "https://store.astm.org/standards/e1461",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "thermal"
+   ]
+  },
+  {
+   "id": "astm-e1269",
+   "org": "ASTM",
+   "designation": "E1269-24",
+   "title": "Standard Test Method for Determining Specific Heat Capacity by Differential Scanning Calorimetry",
+   "scope": "Specific heat capacity of thermally stable solids and liquids by DSC.",
+   "url": "https://store.astm.org/e1269-24.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "thermal"
+   ]
+  },
+  {
+   "id": "astm-d149",
+   "org": "ASTM",
+   "designation": "D149-25",
+   "title": "Standard Test Method for Dielectric Breakdown Voltage and Dielectric Strength of Solid Electrical Insulating Materials at Commercial Power Frequencies",
+   "scope": "Breakdown voltage and dielectric strength of solid insulation at power frequencies.",
+   "url": "https://store.astm.org/d0149-25.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "dielectric"
+   ]
+  },
+  {
+   "id": "astm-d150",
+   "org": "ASTM",
+   "designation": "D150-22",
+   "title": "Standard Test Methods for AC Loss Characteristics and Permittivity (Dielectric Constant) of Solid Electrical Insulation",
+   "scope": "Relative permittivity and dissipation factor from below 1 Hz to several hundred MHz.",
+   "url": "https://store.astm.org/d0150-22.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "dielectric"
+   ]
+  },
+  {
+   "id": "astm-d257",
+   "org": "ASTM",
+   "designation": "D257-14(2021)e1",
+   "title": "Standard Test Methods for DC Resistance or Conductance of Insulating Materials",
+   "scope": "Volume and surface resistivity of insulating materials.",
+   "url": "https://store.astm.org/d0257-14r21e01.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "dielectric"
+   ]
+  },
+  {
+   "id": "astm-e948",
+   "org": "ASTM",
+   "designation": "E948-16(2025)",
+   "title": "Standard Test Method for Electrical Performance of Photovoltaic Cells Using Reference Cells Under Simulated Sunlight",
+   "scope": "Current-voltage performance of a solar cell under simulated sunlight, calibrated with a reference cell.",
+   "url": "https://store.astm.org/e0948-16r20.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "pv"
+   ]
+  },
+  {
+   "id": "astm-e1021",
+   "org": "ASTM",
+   "designation": "E1021-15(2025)",
+   "title": "Standard Test Method for Spectral Responsivity Measurements of Photovoltaic Devices",
+   "scope": "Spectral responsivity and quantum efficiency of a single-junction photovoltaic device.",
+   "url": "https://store.astm.org/e1021-15r19.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "pv"
+   ]
+  },
+  {
+   "id": "iec-60904-1",
+   "org": "IEC",
+   "designation": "IEC 60904-1:2020",
+   "title": "Photovoltaic devices – Part 1: Measurement of photovoltaic current-voltage characteristics",
+   "scope": "Current-voltage curves of solar cells and modules in natural or simulated sunlight.",
+   "url": "https://webstore.iec.ch/publication/32004",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "pv"
+   ]
+  },
+  {
+   "id": "astm-f2547",
+   "org": "ASTM",
+   "designation": "F2547-18(2023)",
+   "title": "Standard Test Method for Determining the Attenuation Properties in a Primary X-ray Beam of Materials Used to Protect Against Radiation Generated During the Use of X-ray Equipment",
+   "scope": "X-ray attenuation of protective materials, leaded or lead-free, at 60 to 130 kVp.",
+   "url": "https://store.astm.org/f2547-18.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "shielding"
+   ]
+  },
+  {
+   "id": "iec-61331-1",
+   "org": "IEC",
+   "designation": "IEC 61331-1:2014",
+   "title": "Protective devices against diagnostic medical X-radiation – Part 1: Determination of attenuation properties of materials",
+   "scope": "Attenuation ratio, build-up factor and lead attenuation equivalent of sheet materials, for X-ray tube voltages up to 400 kV and gamma rays from radionuclides.",
+   "url": "https://webstore.iec.ch/publication/5289",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "shielding"
+   ]
+  },
+  {
+   "id": "astm-e595",
+   "org": "ASTM",
+   "designation": "E595-15(2021)",
+   "title": "Standard Test Method for Total Mass Loss and Collected Volatile Condensable Materials from Outgassing in a Vacuum Environment",
+   "scope": "Outgassing screen at 125 °C in vacuum for 24 h. The standard notes that a total mass loss of 1.00% and collected volatile condensable materials of 0.10% have historically been used as rejection levels for spacecraft materials.",
+   "url": "https://store.astm.org/e0595-15r21.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "outgassing"
+   ]
+  },
+  {
+   "id": "astm-e2089",
+   "org": "ASTM",
+   "designation": "E2089-15(2020)",
+   "title": "Standard Practices for Ground Laboratory Atomic Oxygen Interaction Evaluation of Materials for Space Applications",
+   "scope": "Atomic oxygen erosion of materials in ground facilities, with four reference polymers as witnesses; for surfaces exposed in low Earth orbit.",
+   "url": "https://store.astm.org/e2089-15r20.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "space-environment"
+   ]
+  },
+  {
+   "id": "mmpds",
+   "org": "Battelle / FAA (sold by SAE)",
+   "designation": "MMPDS-2023",
+   "title": "Metallic Materials Properties Development and Standardization (MMPDS) Handbook",
+   "scope": "Statistically based design allowables for metallic materials and fasteners, used across aerospace certification.",
+   "url": "https://saemobilus.sae.org/content/B-991",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "allowables"
+   ]
+  },
+  {
+   "id": "cmh17",
+   "org": "CMH-17 (Wichita State University; sold by SAE)",
+   "designation": "CMH-17 Volumes 1 to 6 (Volume 1 Revision H, 2022)",
+   "title": "Composite Materials Handbook",
+   "scope": "Characterization guidelines, property data and design guidance for polymer, metal and ceramic matrix composites. Part of the Volume 2 data is export controlled.",
+   "url": "https://wichita.edu/industry_and_defense/NIAR/cmh-17/about-cmh-17.php",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "allowables"
+   ]
+  },
+  {
+   "id": "doe-h2-best-practice",
+   "org": "US Department of Energy / NREL",
+   "designation": "Gross, Carrington et al., sections 1–7 (2012–2016)",
+   "title": "Recommended Best Practices for the Characterization of Storage Properties of Hydrogen Storage Materials",
+   "scope": "How to measure hydrogen storage kinetics, capacity, thermodynamics, cycle life, thermal and mechanical properties so that results can be compared.",
+   "url": "https://www.osti.gov/biblio/1718912",
+   "checked": "2026-12-14",
+   "access": "free",
+   "measures": [
+    "hydrogen"
+   ]
+  },
+  {
+   "id": "astm-g65",
+   "org": "ASTM",
+   "designation": "G65-16(2021)",
+   "title": "Standard Test Method for Measuring Abrasion Using the Dry Sand/Rubber Wheel Apparatus",
+   "scope": "Scratching-abrasion resistance of metals and surface treatments as volume lost against a rubber wheel fed with sand; ranks materials rather than predicting service life.",
+   "url": "https://store.astm.org/g0065-16r21.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "wear"
+   ]
+  },
+  {
+   "id": "astm-e9",
+   "org": "ASTM",
+   "designation": "E9-19(2025)e1",
+   "title": "Standard Test Methods of Compression Testing of Metallic Materials at Room Temperature",
+   "scope": "Compressive yield strength, modulus and stress-strain curve of metals, with an annex for cemented carbides.",
+   "url": "https://store.astm.org/standards/e9",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "strength"
+   ]
+  },
+  {
+   "id": "astm-e1225",
+   "org": "ASTM",
+   "designation": "E1225-25a",
+   "title": "Standard Test Method for Thermal Conductivity of Solids Using the Guarded-Comparative-Longitudinal Heat Flow Technique",
+   "scope": "Steady-state thermal conductivity of opaque solids, roughly 0.2 to 200 W/m·K between 90 and 1,300 K, by comparison with reference bars.",
+   "url": "https://store.astm.org/e1225-25a.html",
+   "checked": "2026-12-14",
+   "access": "paid",
+   "measures": [
+    "thermal"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "c-dft",
+   "stage": "compute",
+   "title": "Confirm the energy with DFT",
+   "text": "Generate candidate crystal structures by decorating known structures of similar compositions, relax them with DFT using Materials Project compatible settings, and compute the distance from the hull against an unfiltered reference. A result within about 0.1 eV/atom of the hull makes a measured follow-up worth planning.",
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "c-novelty",
+   "stage": "compute",
+   "title": "Check that it is new",
+   "text": "Search experimental structure databases for the composition: the Crystallography Open Database is free; the ICSD and the Pauling File are paid. Computed databases (Materials Project, OQMD, AFLOW, Alexandria) only show what has been calculated. A composition match cannot tell polymorphs apart, and an 'ordered new compound' can turn out to be a known disordered solid solution.",
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "c-phonon",
+   "stage": "compute",
+   "title": "Check dynamical stability",
+   "text": "Compute phonons of the relaxed structure (for example with Phonopy). Imaginary modes mean the structure would distort.",
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "i-xrd",
+   "stage": "identify",
+   "title": "Identify the phases",
+   "text": "Powder X-ray diffraction with Rietveld refinement against candidate structures. Compare with the Crystallography Open Database (free) or the ICDD Powder Diffraction File (paid). Check for disorder and secondary phases.",
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "i-composition",
+   "stage": "identify",
+   "title": "Confirm the composition",
+   "text": "Energy-dispersive X-ray spectroscopy in an electron microscope for a quick check, and ICP optical emission spectrometry or X-ray fluorescence for bulk composition. Light elements (H, B, C, N, O, F) need dedicated methods such as combustion or inert gas fusion analysis.",
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "i-density",
+   "stage": "identify",
+   "title": "Measure density",
+   "text": "Archimedes density shows whether a sample is dense enough for property tests and checks the predicted density.",
+   "standards": [
+    "astm-b962"
+   ],
+   "when": {
+    "always": true
+   }
+  },
+  {
+   "id": "q-hazard",
+   "stage": "measure",
+   "title": "Characterize hazards and stability in air",
+   "text": "Check air and moisture sensitivity, and prepare a safety data sheet before the material leaves the lab.",
+   "when": {
+    "always": true
+   }
+  }
+ ],
+ "uses": [
+  {
+   "id": "spacecraft",
+   "title": "Spacecraft and vacuum-exposed hardware",
+   "text": "Materials used in vacuum or on exposed surfaces are commonly checked for outgassing, stress-corrosion behaviour, fracture toughness, and atomic-oxygen erosion. Which of the items below apply depends on where the material sits.",
+   "requirements": [
+    {
+     "text": "Vacuum outgassing",
+     "standards": [
+      "astm-e595"
+     ],
+     "limit": "Total mass loss 1.00% and collected volatile condensable materials 0.10% have historically been used as rejection levels."
+    },
+    {
+     "text": "Fracture toughness of structural parts",
+     "standards": [
+      "astm-e399",
+      "astm-e1820"
+     ]
+    },
+    {
+     "text": "Atomic oxygen erosion of surfaces exposed in low Earth orbit",
+     "standards": [
+      "astm-e2089"
+     ]
+    },
+    {
+     "text": "Statistically based design allowables before structural use",
+     "standards": [
+      "mmpds",
+      "cmh17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aircraft",
+   "title": "Aircraft structures (FAA)",
+   "text": "Structural materials for certified aircraft need statistically based design values and a controlled process specification.",
+   "requirements": [
+    {
+     "text": "Design allowables for metals and fasteners",
+     "standards": [
+      "mmpds"
+     ]
+    },
+    {
+     "text": "Characterization and allowables for composites",
+     "standards": [
+      "cmh17"
+     ]
+    },
+    {
+     "text": "Tensile, toughness and impact data for metals",
+     "standards": [
+      "astm-e8",
+      "astm-e399",
+      "astm-e23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medical-shielding",
+   "title": "Medical X-ray protective materials",
+   "text": "Protective sheet materials for diagnostic X-ray rooms, aprons and containers are rated by their attenuation, usually as a lead equivalent at stated tube voltages.",
+   "requirements": [
+    {
+     "text": "Attenuation ratio, build-up factor and lead attenuation equivalent",
+     "standards": [
+      "iec-61331-1"
+     ]
+    },
+    {
+     "text": "Primary-beam X-ray attenuation at 60 to 130 kVp",
+     "standards": [
+      "astm-f2547"
+     ]
+    },
+    {
+     "text": "Areal density and uniformity of the sheet",
+     "standards": [
+      "astm-b962"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electrical-insulation",
+   "title": "Electrical insulation and dielectrics",
+   "text": "Insulators are qualified by breakdown strength, resistivity and dielectric loss at the use frequency and temperature.",
+   "requirements": [
+    {
+     "text": "Dielectric breakdown strength",
+     "standards": [
+      "astm-d149"
+     ]
+    },
+    {
+     "text": "Permittivity and dissipation factor",
+     "standards": [
+      "astm-d150"
+     ]
+    },
+    {
+     "text": "Volume and surface resistivity",
+     "standards": [
+      "astm-d257"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photovoltaic",
+   "title": "Photovoltaic absorbers",
+   "text": "An absorber is judged in a working cell: current-voltage performance under a reference spectrum and the spectral response.",
+   "requirements": [
+    {
+     "text": "Cell current-voltage characteristics under simulated sunlight",
+     "standards": [
+      "iec-60904-1",
+      "astm-e948"
+     ]
+    },
+    {
+     "text": "Spectral responsivity and quantum efficiency",
+     "standards": [
+      "astm-e1021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hydrogen-storage",
+   "title": "Hydrogen storage materials",
+   "text": "Capacity, release temperature, kinetics and cycle life are measured with comparable protocols; the US Department of Energy targets apply to the whole storage system, not the material alone.",
+   "requirements": [
+    {
+     "text": "Capacity, kinetics, thermodynamics and cycle life",
+     "standards": [
+      "doe-h2-best-practice"
+     ],
+     "limit": "System targets: 0.055 kg H2 per kg system for 2025, 0.065 ultimate (DOE, table updated May 2017)."
+    }
+   ]
+  },
+  {
+   "id": "wear-parts",
+   "title": "Tools, wear parts and hard coatings",
+   "text": "Hard materials are qualified by hardness, toughness and wear against the counterface they will meet.",
+   "requirements": [
+    {
+     "text": "Hardness (metals: Vickers or Knoop; ceramics: Vickers in GPa)",
+     "standards": [
+      "astm-e92",
+      "astm-c1327",
+      "astm-e384"
+     ]
+    },
+    {
+     "text": "Fracture toughness of ceramics",
+     "standards": [
+      "astm-c1421"
+     ]
+    },
+    {
+     "text": "Flexural strength of ceramics",
+     "standards": [
+      "astm-c1161"
+     ]
+    },
+    {
+     "text": "Sliding wear and friction",
+     "standards": [
+      "astm-g99"
+     ]
+    }
+   ]
+  }
+ ]
+}

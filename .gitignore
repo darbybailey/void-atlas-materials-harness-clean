@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+apps/web/public/data/
+apps/web/dist/
+data/build/
+vendor/
+*.log
+__pycache__/
+.DS_Store
