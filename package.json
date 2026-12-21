@@ -1,8 +1,8 @@
 {
   "name": "void-atlas-materials-harness",
   "private": true,
-  "version": "0.2.0",
-  "description": "Void Atlas 2.0 materials calculation harness. Ships no compound catalog. A user can load their own open tables.",
+  "version": "0.1.0",
+  "description": "Void Atlas materials calculation harness. Ships no compound catalog. A user can load their own open tables.",
   "license": "Apache-2.0",
   "type": "module",
   "workspaces": [

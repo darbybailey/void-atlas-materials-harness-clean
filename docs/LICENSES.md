@@ -6,7 +6,7 @@ This is a description of remaining sources, not legal advice.
 
 ## Software
 
-The harness code is prepared under the Apache License, Version 2.0. See [LICENSE](../LICENSE).
+The harness code is licensed under the Apache License, Version 2.0. See [LICENSE](../LICENSE).
 
 | Package | Licence |
 |---|---|

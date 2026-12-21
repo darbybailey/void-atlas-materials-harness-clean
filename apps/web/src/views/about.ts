@@ -19,7 +19,7 @@ export function AboutView() {
       <li>Prices and US production: USGS Mineral Commodity Summaries 2026. Critical minerals: the 2025 US list (Federal Register, 7 November 2025). Chinese export controls: MOFCOM announcements, checked ${(meta?.sourcing_meta as any)?.controls_checked ?? ''}.</li>
       <li>Standards: ${S.standards?.standards.length ?? 0} ASTM, IEC, MMPDS, CMH-17 and energy-department documents, each checked on its publisher's page on ${S.standards?.checked ?? ''}. Only designations, titles and short scopes in our own words are shown.</li></ul></section>
     <section><h3>What the desk cannot tell you</h3><p style="margin:0">It does not predict crystal structures, damping, strength, fatigue or corrosion. Export-control notes describe published rules and their dates; they are not legal advice. Claude's answers can be wrong; the desk gives Claude the same data through tools and shows what it looked up.</p></section>
-    <section><h3>Status</h3><p style="margin:0">Empty calculation harness. The code is prepared under the Apache 2.0 licence.</p></section>
+    <section><h3>Status</h3><p style="margin:0">Empty calculation harness. The code is licensed under the Apache 2.0 licence.</p></section>
   </article></div>`;
 }
 

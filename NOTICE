@@ -1,7 +1,7 @@
 Void Atlas materials harness
 Copyright 2026 Pip Projects, Inc.
 
-This product is prepared under the Apache License, Version 2.0 (see LICENSE).
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
 This copy ships empty known-compound, candidate, near-hull, phase, and reference-gap files.
 The page needs an element table to boot. That table is documented in DATA_REMAINING.md.

@@ -61,7 +61,7 @@ Object keyed by chemical system. This copy ships `{}`.
 
 ## meta.json
 
-Build metadata. This copy sets `version` `0.2.0`, `edition` `empty-harness`, `known_basis` `open`. `stats` records zero compounds, zero candidates, zero near-hull rows, and 118 elements. `energies_keV` is `[60, 100, 140, 662]`. `sources` lists the remaining boot-table sources.
+Build metadata. This copy sets `version` `0.1.0`, `edition` `empty-harness`, `known_basis` `open`. `stats` records zero compounds, zero candidates, zero near-hull rows, and 118 elements. `energies_keV` is `[60, 100, 140, 662]`. `sources` lists the remaining boot-table sources.
 
 ## standards.json
 

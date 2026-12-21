@@ -2,13 +2,13 @@
 
 Reusable calculation architecture for first-pass screening of inorganic compositions.
 
-This repository is the Void Atlas 2.0 harness. It ships one shared TypeScript calculation core (`packages/core`), a Preact page (`apps/web`), empty catalog files, and a 118-element boot table. A user can load their own open JSON tables in the schema in [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
+This repository is the Void Atlas materials harness. It ships one shared TypeScript calculation core (`packages/core`), a Preact page (`apps/web`), empty catalog files, and a 118-element boot table. A user can load their own open JSON tables in the schema in [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
 
 It carries no compound catalog, no candidate list, and no near-hull dump.
 
 The optional hosted server in `apps/worker` is part of the original monorepo harness. It is off by default. Do not deploy it from this repository.
 
-Version `0.2.0` is the current code version.
+Version `0.1.0` is the current code version.
 
 The architecture is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
@@ -82,7 +82,7 @@ docs            architecture, schema, methods, and short notes
 
 ## Licence
 
-The code is prepared under the Apache License 2.0 ([LICENSE](LICENSE)). Remaining data sources are listed in [NOTICE](NOTICE) and [docs/LICENSES.md](docs/LICENSES.md).
+The code is licensed under the Apache License 2.0 ([LICENSE](LICENSE)). Remaining data sources are listed in [NOTICE](NOTICE) and [docs/LICENSES.md](docs/LICENSES.md).
 
 How AI tools were used: [AI_USE.md](AI_USE.md). How to cite: [CITATION.cff](CITATION.cff).
 

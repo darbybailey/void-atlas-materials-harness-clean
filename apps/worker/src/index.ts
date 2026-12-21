@@ -16,7 +16,7 @@ import { adminCredits, adminInvite, adminOverview, adminPlan, adminUninvite, cre
 import { apiV1 } from './apiv1.ts';
 import { checkOrigin, HttpError, json } from './util.ts';
 
-const VERSION = '0.2.0';
+const VERSION = '0.1.0';
 
 /** Paths anyone may reach: health, the sign-in flow and its page, and (when payments are on) the Stripe webhook. */
 function isPublic(p: string, env: Env): boolean {

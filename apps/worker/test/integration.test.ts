@@ -37,7 +37,7 @@ d('hosted desk', () => {
   it('reports health with every switch off by default except the test settings', async () => {
     const h = await (await fetch(`${BASE}/api/health`)).json();
     expect(h.desk).toBe(true);
-    expect(h.version).toBe('0.2.0');
+    expect(h.version).toBe('0.1.0');
     expect(h.gate).toBe(true);
     expect(h.features).toEqual({ answers: 'admin', payments: false, dataApi: false });
   });
