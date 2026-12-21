@@ -42,7 +42,7 @@ d('the empty harness tables', () => {
     expect(store.elements.every(e => e.risk == null && e.conc == null && e.top3 == null && e.recyc == null && e.subst == null)).toBe(true);
     expect(store.elements.every(e => e.src?.g == null && e.src?.en == null)).toBe(true);
     expect(store.elements.every(e => e.uses == null && e.BE_A == null)).toBe(true);
-    expect(store.standards?.standards.every(s => s.org !== 'NASA' && !String(s.designation).startsWith('NASA-STD') && !String(s.designation).startsWith('MSFC-STD'))).toBe(true);
+    expect([...new Set((store.standards?.standards ?? []).map(s => s.org))].sort()).toEqual(['ASTM', 'Battelle / FAA (sold by SAE)', 'CMH-17 (Wichita State University; sold by SAE)', 'IEC', 'US Department of Energy / NREL']);
   });
 
   it('omits unverified mechanical values and compilation fallback prices', () => {
